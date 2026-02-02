@@ -1,0 +1,36 @@
+body {
+  background-color: lightgray;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+#app {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px solid black;
+  padding: 20px;
+  margin: 0;
+  gap: 0px;
+}
+
+li {
+  display: grid;
+  grid-template-columns: 100px 120px 100px;
+  gap: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li:nth-child(odd) {
+  background-color: #f0f0f0;
+}
+
+li:nth-child(even) {
+  background-color: #e0e0e0;
+}
